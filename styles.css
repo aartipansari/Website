@@ -1,0 +1,307 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;color:#34251d;background:#fffaf1;font-family:"DM Sans",sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}.topline{background:#6f2416;color:#ffe8b3;text-align:center;padding:7px 16px;font-size:12px;letter-spacing:1.4px}.topline span{margin-left:14px;opacity:.8;letter-spacing:.3px}.site-header{height:84px;padding:8px clamp(18px,5vw,76px);display:flex;align-items:center;justify-content:space-between;background:#fffaf1;position:sticky;top:0;z-index:20;box-shadow:0 5px 24px #45200c12}.brand img{width:170px;height:66px;object-fit:contain}.nav{display:flex;align-items:center;gap:clamp(12px,2vw,28px);font-size:13px;font-weight:700;color:#624331}.nav a{transition:.2s}.nav a:hover{color:#b45c1c}.nav .nav-cta{background:#7c2d12;color:#fff5df;padding:10px 18px;border-radius:30px}.menu-toggle{display:none;border:0;background:none;font-size:26px;color:#7c2d12}.hero{min-height:610px;position:relative;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,rgba(40,16,8,.82),rgba(62,24,8,.48),rgba(42,18,7,.12)),url("https://images.unsplash.com/photo-1604608672516-6f5d7b9a3a4e?auto=format&fit=crop&w=2000&q=85") center/cover no-repeat,#813b19}.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 50%,#f3b85b30,transparent 48%);pointer-events:none}.hero-content{position:relative;z-index:1;max-width:760px;padding:90px clamp(24px,9vw,140px);color:#fff8e9}.eyebrow,.section-kicker{font-size:11px;letter-spacing:3px;font-weight:700;color:#c18a35}.hero .eyebrow{color:#f4cf82}.mantra{font-family:"Tiro Devanagari Hindi",serif;color:#f3c45e;font-size:27px;margin:26px 0 8px}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(43px,6vw,76px);line-height:1.09;margin:0 0 22px;font-weight:600}.hero h1 em{color:#f5c65e;font-style:normal}.hero-copy{font-size:17px;max-width:550px;color:#f7e7d3}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:12px;border:0;border-radius:4px;padding:14px 23px;font-weight:700;font-size:13px;cursor:pointer;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn-gold{background:#e7b64e;color:#48230f}.btn-outline{border:1px solid #f8e4c0;color:#fff8e9}.hero-note{position:absolute;z-index:2;right:5%;bottom:25px;color:#f8d58b;font-family:"Tiro Devanagari Hindi",serif;letter-spacing:1px}.section{padding:92px clamp(22px,8vw,120px)}.section h2{font-family:"Playfair Display",serif;font-size:clamp(34px,4vw,49px);line-height:1.2;margin:10px 0 18px;color:#4a2b1c}.section h2 span{color:#b66b27}.lead{font-family:"Playfair Display",serif;font-size:21px;max-width:780px;color:#795a42}.intro-grid{display:grid;grid-template-columns:210px 1fr;gap:45px;align-items:center;margin-top:42px;max-width:950px}.intro-grid p{color:#705b4b}.intro-mark{height:180px;width:180px;border:1px solid #d9b56e;border-radius:50%;display:grid;place-content:center;text-align:center;font-family:"Tiro Devanagari Hindi",serif;font-size:55px;color:#a65b20;background:radial-gradient(circle,#fff2d4,#f7dfad)}.intro-mark small{font:12px "DM Sans";letter-spacing:2px}.section-soft{background:#f8efdf}.section-sub{max-width:690px;color:#806a57;margin:0 0 35px}.story-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:35px}.story-card{background:#fffaf2;padding:27px 24px;border:1px solid #ebddc7;min-height:260px;box-shadow:0 10px 30px #70401808}.story-number{font-family:"Playfair Display";font-size:32px;color:#c58b36}.story-card h3,.form-card h3,.contact-card h3{font-family:"Playfair Display",serif;font-size:21px;color:#542d1a;margin:9px 0}.story-card p{font-size:14px;color:#7b6756}.value-tag{display:inline-block;color:#9d5b1d;background:#f7e9ce;padding:5px 10px;font-size:11px;border-radius:20px;font-weight:700}.small-note,.form-note{font-size:11px;color:#9b8877;margin-top:20px}.bhajans{background:#fffaf1}.bhajan-list{max-width:900px;border-top:1px solid #e7d8c2}.bhajan{display:flex;align-items:center;gap:18px;padding:19px 12px;border-bottom:1px solid #e7d8c2;transition:background .2s}.bhajan:hover{background:#fbf0dc}.play{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#f2dfb9;color:#8b451d;font-size:13px}.bhajan b{display:block;color:#56321f}.bhajan small{display:block;color:#907966;font-size:12px}.listen{margin-left:auto;color:#a45a20;font-size:12px;font-weight:700;white-space:nowrap}.section-dark{background:#4e2117;color:#fff3dc}.section-dark h2{color:#fff4df}.section-dark h2 span{color:#edbd5b}.section-dark .section-kicker{color:#e8bd67}.values-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;margin-top:42px}.values-grid>div{border-top:1px solid #9b6c4a;padding-top:22px}.value-symbol{font-family:"Tiro Devanagari Hindi";font-size:35px;color:#edc16a}.values-grid h3{font-family:"Playfair Display";font-size:21px;margin:8px 0}.values-grid p{font-size:14px;color:#e2c9b2}.email-section{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:70px;background:#fffaf1}.email-copy p{max-width:600px;color:#796553}.email-example{display:inline-block;background:#f7ebd6;border:1px solid #e7d2a8;padding:13px 18px;margin:15px 0 20px;color:#5a3521;font-weight:700;font-size:clamp(17px,2.4vw,24px);border-radius:4px}.email-example span{color:#a95c20}.check-list{padding-left:20px;color:#725d4b;font-size:14px;margin-bottom:26px}.check-list li{padding:4px 0}.btn-maroon{background:#7b2c19;color:#fff6e6}.email-seal{width:min(300px,100%);aspect-ratio:1;border-radius:50%;margin:auto;background:radial-gradient(circle,#fff6e2 42%,#e9c36f 43%,#a65b23 44%,#6c2818 46%,#8f401d 70%,#e7b95b 71%,#f9edcf 73%);display:grid;place-items:center;box-shadow:0 18px 45px #65331520}.seal-inner{width:70%;height:70%;border:1px solid #c48c3d;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#7a3519;text-align:center}.seal-inner span{font:30px "Tiro Devanagari Hindi"}.seal-inner b{font-family:"Playfair Display";font-size:20px}.seal-inner small{font-size:9px;letter-spacing:2px;margin-top:8px}.contact-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:25px;max-width:1000px}.form-card,.contact-card{background:#fffaf2;border:1px solid #eadbc5;padding:30px;box-shadow:0 12px 35px #6037190b}.form-card label{display:block;font-size:12px;font-weight:700;color:#60432f;margin:15px 0 6px}.form-card label b{color:#b24b25}.form-card input,.form-card textarea{width:100%;border:1px solid #dfceb7;background:#fffdf9;padding:13px 12px;font:14px "DM Sans";color:#3d2b20;border-radius:3px;outline:none}.form-card input:focus,.form-card textarea:focus{border-color:#b77b32;box-shadow:0 0 0 3px #d9ad5c22}.email-input{display:flex;align-items:center;border:1px solid #dfceb7;background:#fffdf9}.email-input input{border:0;min-width:0}.email-input span{font-size:12px;color:#a25b27;white-space:nowrap;padding-right:10px}.submit{width:100%;margin-top:22px}.form-status{font-size:12px;color:#477345}.contact-card{background:#6e2b1c;color:#f9ead2;display:flex;flex-direction:column;justify-content:center}.contact-card h3{color:#fff0d6;font-size:27px}.contact-card p{color:#efd8bb;font-size:14px}.contact-icon{font:42px "Tiro Devanagari Hindi";color:#edc16a}.contact-line{display:inline-block;color:#f5cc77;font-weight:700;margin:15px 0}.address{border-top:1px solid #a66c50;padding-top:20px}.mantra-small{font:20px "Tiro Devanagari Hindi";color:#edc16a;margin-top:15px}.footer{background:#321811;color:#e8d2b8;text-align:center;padding:45px 20px 25px}.footer-brand img{width:160px;height:65px;object-fit:contain;background:#fffaf1;border-radius:4px}.footer p{font-family:"Playfair Display";font-size:17px;max-width:600px;margin:18px auto 22px}.footer-links{display:flex;justify-content:center;gap:23px;flex-wrap:wrap;margin:20px 0 28px;font-size:12px}.footer-links a:hover{color:#f3c66c}.footer small{color:#b99d83}.footer-mantra{font:18px "Tiro Devanagari Hindi";color:#e8bd67;margin-top:16px}
+@media(max-width:950px){.nav{gap:12px;font-size:11px}.brand img{width:135px}.story-grid,.values-grid{grid-template-columns:repeat(2,1fr)}.email-section{gap:30px}}
+@media(max-width:700px){.topline span{display:none}.site-header{height:72px}.brand img{width:145px;height:58px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fffaf1;padding:14px 22px 22px;box-shadow:0 12px 20px #3b1c1018;flex-direction:column;align-items:stretch;font-size:14px}.nav.open{display:flex}.nav a{padding:9px 4px}.nav .nav-cta{text-align:center;margin-top:5px}.hero{min-height:600px;background-position:62% center}.hero-content{padding:75px 25px}.hero h1{font-size:47px}.hero-copy{font-size:15px}.hero-note{font-size:11px;right:20px}.section{padding:68px 23px}.intro-grid{grid-template-columns:1fr;gap:20px}.intro-mark{width:145px;height:145px;font-size:43px}.story-grid,.values-grid{grid-template-columns:1fr}.story-card{min-height:0}.email-section,.contact-layout{grid-template-columns:1fr}.email-seal{width:230px;grid-row:1}.email-copy{grid-row:2}.form-card,.contact-card{padding:23px}.bhajan{gap:11px}.bhajan small{max-width:230px}.listen{font-size:11px}.section h2{font-size:36px}}
+
+
+/* Added devotional imagery, Ayodhya location and favicon-ready layout */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,.72fr);align-items:center}
+.hero-content{max-width:760px;padding-right:25px}
+.hero-visual{position:relative;z-index:2;justify-self:center;width:min(340px,78%);height:470px;margin:45px 7vw 45px 0;border:5px solid #e7bd62;border-radius:180px 180px 18px 18px;overflow:hidden;box-shadow:0 18px 55px #1c0d08a6}
+.hero-visual img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.hero-visual span{position:absolute;bottom:0;left:0;right:0;text-align:center;padding:10px;background:linear-gradient(transparent,#32170cdd);color:#f8d58b;font:20px "Tiro Devanagari Hindi"}
+.intro-grid{grid-template-columns:180px minmax(0,1fr) minmax(180px,230px)}
+.intro-image{width:100%;height:260px;object-fit:cover;object-position:center 20%;border-radius:110px 110px 8px 8px;border:4px solid #e7c477;box-shadow:0 12px 30px #60371920}
+.ayodhya{background:#fffaf1}
+.ayodhya-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;margin:30px 0}
+.ayodhya-layout>img{width:100%;height:330px;object-fit:cover;border-radius:5px;box-shadow:0 14px 35px #60371920}
+.ayodhya-info{padding:20px}
+.ayodhya-info h3{font:27px "Playfair Display",serif;color:#542d1a;margin:0 0 12px}
+.ayodhya-info p{color:#796553}
+.map-frame{height:360px;border:5px solid #f2e2c5;box-shadow:0 12px 30px #60371912}
+.map-frame iframe{width:100%;height:100%;border:0}
+@media(max-width:950px){
+ .hero{grid-template-columns:minmax(0,1fr) 280px}
+ .hero-visual{width:245px;height:390px;margin-right:25px}
+ .intro-grid{grid-template-columns:160px minmax(0,1fr)}
+ .intro-image{grid-column:2;width:220px;height:230px}
+}
+@media(max-width:700px){
+ .hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-bottom:55px}
+ .hero-content{padding:65px 25px 20px}
+ .hero-visual{width:220px;height:290px;margin:10px auto 30px}
+ .hero-note{bottom:12px}
+ .intro-grid{grid-template-columns:1fr;gap:20px}
+ .intro-image{grid-column:auto;width:100%;height:300px;object-position:center 18%}
+ .ayodhya-layout{grid-template-columns:1fr;gap:12px}
+ .ayodhya-layout>img{height:250px}
+ .ayodhya-info{padding:10px 0}
+ .map-frame{height:300px}
+}
+
+
+/* Home hero alignment and Ramayan wisdom section */
+.hero{grid-template-columns:minmax(0,1.08fr) minmax(280px,.82fr);gap:24px;background:linear-gradient(115deg,#4b1e12 0%,#813b19 58%,#a75c24 100%)}
+.hero-content{max-width:none;padding:80px clamp(24px,6vw,90px);grid-column:1;grid-row:1}
+.hero-visual{grid-column:2;grid-row:1;width:min(390px,88%);height:460px;margin:38px auto;border:6px solid #f0c45d;border-radius:18px;box-shadow:0 18px 48px #2a100b80}
+.hero-visual img{object-position:center 40%}
+.hero-note{left:6%;right:auto}
+.ramayan-wisdom{background:linear-gradient(135deg,#fff1c9 0%,#fffaf0 48%,#ffe2b5 100%)}
+.ramayan-wisdom>.section-kicker,.ramayan-wisdom>h2,.ramayan-wisdom>.section-sub,.wisdom-note{max-width:1050px;margin-left:auto;margin-right:auto}
+.ramayan-wisdom>h2{font-family:"Tiro Devanagari Hindi","Playfair Display",serif}
+.wisdom-list{max-width:1050px;margin:34px auto 0;display:grid;gap:18px}
+.wisdom-card{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;gap:24px;padding:18px;background:linear-gradient(110deg,#fffdf7,#fff0cf);border:1px solid #e8bd65;border-left:6px solid #d58a20;border-radius:12px;box-shadow:0 10px 26px #8d4a1715}
+.wisdom-card:nth-child(even){background:linear-gradient(110deg,#fff0df,#fffaf0);border-left-color:#a84322}
+.wisdom-card img{width:150px;height:150px;object-fit:cover;object-position:center 25%;border-radius:10px;border:3px solid #e6b84e;box-shadow:0 6px 16px #6a351b25}
+.wisdom-number{display:inline-block;color:#9c4b1e;background:#ffe2a2;padding:4px 11px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:.5px}
+.wisdom-copy h3{font-family:"Tiro Devanagari Hindi",serif;font-size:clamp(19px,2.3vw,25px);line-height:1.75;color:#792d18;margin:10px 0 7px}
+.wisdom-copy p{font-family:"Tiro Devanagari Hindi",serif;color:#5d4635;font-size:16px;line-height:1.9;margin:0}
+.wisdom-copy p b{color:#a14b1e}
+.wisdom-note{margin-top:22px;color:#856344;font-size:12px}
+@media(max-width:950px){.hero{grid-template-columns:minmax(0,1fr) 260px}.hero-visual{width:235px;height:370px;margin:30px auto}.hero-content{padding:60px 22px}.wisdom-card{grid-template-columns:125px minmax(0,1fr)}.wisdom-card img{width:125px;height:140px}}
+@media(max-width:700px){.hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-bottom:55px}.hero-content{padding:58px 25px 15px}.hero-visual{width:235px;height:300px;margin:12px auto 28px}.hero-note{left:20px;right:20px;text-align:center}.wisdom-card{grid-template-columns:92px minmax(0,1fr);gap:13px;padding:12px}.wisdom-card img{width:92px;height:118px}.wisdom-copy h3{font-size:16px;line-height:1.7}.wisdom-copy p{font-size:13px;line-height:1.75}.wisdom-number{font-size:10px}.ramayan-wisdom>h2{font-size:30px}}
+
+/* Social Media Section */
+
+.social-section {
+  background: linear-gradient(135deg, #fff1d6, #fffaf1, #f7e5c5);
+  text-align: center;
+}
+
+.social-grid {
+  max-width: 850px;
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.social-card {
+  display: block;
+  padding: 38px 25px;
+  border-radius: 14px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 12px 30px #4b211c20;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.social-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 38px #4b211c35;
+}
+
+.facebook {
+  background: linear-gradient(135deg, #1877f2, #084ba6);
+}
+
+.instagram {
+  background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+}
+
+.social-icon {
+  width: 65px;
+  height: 65px;
+  margin: auto;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.social-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  margin: 18px 0 8px;
+  color: white;
+}
+
+.social-card p {
+  font-size: 14px;
+  color: white;
+  opacity: .95;
+}
+
+.social-card span {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: white;
+  color: #71301c;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media(max-width:700px) {
+  .social-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+/* Updated Connect Section */
+
+.social-section {
+  background: linear-gradient(135deg, #fff1d6, #fffaf1, #f7e5c5);
+  text-align: center;
+}
+
+.social-description {
+  max-width: 690px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.social-grid {
+  max-width: 850px;
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.social-card {
+  display: block;
+  padding: 38px 25px;
+  border-radius: 14px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 12px 30px #4b211c20;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.social-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 38px #4b211c35;
+}
+
+.facebook {
+  background: linear-gradient(135deg, #1877f2, #084ba6);
+}
+
+.instagram {
+  background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+}
+
+.social-icon {
+  width: 65px;
+  height: 65px;
+  margin: auto;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.social-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  margin: 18px 0 8px;
+  color: white;
+}
+
+.social-card p {
+  font-size: 14px;
+  color: white;
+  opacity: .95;
+  text-align: center;
+}
+
+.social-card span {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: white;
+  color: #71301c;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media(max-width:700px) {
+  .social-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+/* Ramayan Wisdom - 8 cards in 2 rows */
+.wisdom-list {
+  max-width: 1150px;
+  margin: 35px auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.wisdom-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+  background: #fffaf0;
+  border: 1px solid #e6c77b;
+  border-radius: 15px;
+  box-shadow: 0 8px 22px #60371915;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.wisdom-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px #60371925;
+}
+
+.wisdom-card > img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.wisdom-copy {
+  padding: 18px 15px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.wisdom-number {
+  display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 12px;
+}
+
+.wisdom-copy h3 {
+  font-size: 19px;
+  line-height: 1.8;
+  margin: 0 0 12px;
+}
+
+.wisdom-copy p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 950px) {
+  .wisdom-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 520px) {
+  .wisdom-list {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .wisdom-card > img {
+    height: 220px;
+  }
+}
